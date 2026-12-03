@@ -56,7 +56,7 @@ apt-get install --yes \
   "apt-transport-https=2.8.4ubuntu0.1" \
   "libapt-pkg6.0t64=2.8.4ubuntu0.1" \
   "gzip=1.12-1ubuntu3.2" \
-  "ca-certificates=20260816ubuntu0.24.04.2" \
+  "ca-certificates=20261130ubuntu0.24.04.1" \
   "curl=8.5.0-2ubuntu10.16" \
   "libbrotli1=1.1.0-2ubuntu0.1" \
   "libcurl3t64-gnutls=8.5.0-2ubuntu10.16" \
@@ -80,9 +80,9 @@ apt-get install --yes \
   "perl=5.38.2-3.2ubuntu0.7" \
   "perl-base=5.38.2-3.2ubuntu0.7" \
   "perl-modules-5.38=5.38.2-3.2ubuntu0.7" \
-  "libssl3t64=3.0.13-0ubuntu3.16" \
+  "libssl3t64=3.0.13-0ubuntu3.18" \
   "libpcre2-8-0=10.42-4ubuntu2.2" \
-  "openssl=3.0.13-0ubuntu3.16" \
+  "openssl=3.0.13-0ubuntu3.18" \
   "openssh-client=1:9.6p1-3ubuntu13.20" \
   "libheif1=1.17.6-1ubuntu4.10" \
   "libheif-plugin-aomdec=1.17.6-1ubuntu4.10" \
