@@ -1,6 +1,6 @@
 #checkov:skip=CKV_DOCKER_2: HEALTHCHECK not required - Health checks are implemented downstream of this image
 
-FROM docker.io/library/ubuntu:24.04@sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b
+FROM docker.io/library/ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391
 
 LABEL org.opencontainers.image.vendor="Ministry of Justice" \
       org.opencontainers.image.authors="Analytical Platform (analytical-platform@digital.justice.gov.uk)" \
@@ -56,14 +56,16 @@ apt-get install --yes \
   "apt-transport-https=2.8.4ubuntu0.1" \
   "libapt-pkg6.0t64=2.8.4ubuntu0.1" \
   "gzip=1.12-1ubuntu3.2" \
-  "ca-certificates=20260816ubuntu0.24.04.2" \
+  "ca-certificates=20261130ubuntu0.24.04.1" \
   "curl=8.5.0-2ubuntu10.16" \
   "libbrotli1=1.1.0-2ubuntu0.1" \
   "libcurl3t64-gnutls=8.5.0-2ubuntu10.16" \
   "libcurl4t64=8.5.0-2ubuntu10.16" \
-  "git=1:2.43.0-1ubuntu7.4" \
+  "git=1:2.43.0-1ubuntu7.5" \
+  "git-man=1:2.43.0-1ubuntu7.5" \
   "gpg=2.4.4-2ubuntu17.6" \
-  "jq=1.7.1-3ubuntu0.24.04.2" \
+  "jq=1.7.1-3ubuntu0.24.04.3" \
+  "libjq1=1.7.1-3ubuntu0.24.04.3" \
   "libcap2=1:2.66-5ubuntu2.4" \
   "libaom3=3.8.2-2ubuntu0.2" \
   "libgnutls30t64=3.8.3-1.1ubuntu3.6" \
@@ -78,9 +80,9 @@ apt-get install --yes \
   "perl=5.38.2-3.2ubuntu0.7" \
   "perl-base=5.38.2-3.2ubuntu0.7" \
   "perl-modules-5.38=5.38.2-3.2ubuntu0.7" \
-  "libssl3t64=3.0.13-0ubuntu3.16" \
+  "libssl3t64=3.0.13-0ubuntu3.18" \
   "libpcre2-8-0=10.42-4ubuntu2.2" \
-  "openssl=3.0.13-0ubuntu3.16" \
+  "openssl=3.0.13-0ubuntu3.18" \
   "openssh-client=1:9.6p1-3ubuntu13.20" \
   "libheif1=1.17.6-1ubuntu4.10" \
   "libheif-plugin-aomdec=1.17.6-1ubuntu4.10" \
@@ -92,7 +94,10 @@ apt-get install --yes \
   "libkrb5-3=1.20.1-6ubuntu2.12" \
   "libkrb5support0=1.20.1-6ubuntu2.12" \
   "libelf1t64=0.190-1.1ubuntu0.2" \
-  "libexpat1=2.6.1-2ubuntu0.7"
+  "libexpat1=2.6.1-2ubuntu0.8" \
+  "libsasl2-2=2.1.28+dfsg1-5ubuntu3.2" \
+  "libsasl2-modules=2.1.28+dfsg1-5ubuntu3.2" \
+  "libsasl2-modules-db=2.1.28+dfsg1-5ubuntu3.2"
 
 apt-get clean --yes
 
@@ -141,7 +146,10 @@ apt-get update --yes
 apt-get install --yes \
   "r-base=${R_VERSION}" \
   "r-base-core=${R_VERSION}" \
-  "r-recommended=${R_VERSION}"
+  "r-recommended=${R_VERSION}" \
+  "icu-devtools=74.2-1ubuntu3.2" \
+  "libicu-dev=74.2-1ubuntu3.2" \
+  "libicu74=74.2-1ubuntu3.2"
 
 apt-get clean --yes
 
