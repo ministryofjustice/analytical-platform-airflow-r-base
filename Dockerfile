@@ -97,7 +97,14 @@ apt-get install --yes \
   "libexpat1=2.6.1-2ubuntu0.8" \
   "libsasl2-2=2.1.28+dfsg1-5ubuntu3.2" \
   "libsasl2-modules=2.1.28+dfsg1-5ubuntu3.2" \
-  "libsasl2-modules-db=2.1.28+dfsg1-5ubuntu3.2"
+  "libsasl2-modules-db=2.1.28+dfsg1-5ubuntu3.2" \
+  "bsdutils=1:2.39.3-9ubuntu6.7" \
+  "libblkid1=2.39.3-9ubuntu6.7" \
+  "libmount1=2.39.3-9ubuntu6.7" \
+  "libsmartcols1=2.39.3-9ubuntu6.7" \
+  "libuuid1=2.39.3-9ubuntu6.7" \
+  "mount=2.39.3-9ubuntu6.7" \
+  "util-linux=2.39.3-9ubuntu6.7"
 
 apt-get clean --yes
 
