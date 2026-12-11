@@ -4,97 +4,10 @@
 
 # Ignore rules for known vulnerabilities that cannot be easily fixed
 ignore:
-  - vulnerability: CVE-2026-11940
-    expires-at: "2026-10-25"
-    reason: &aws_cli_embedded_python_reason >-
-      Accepted temporary risk: this finding is limited to the Python 3.14.6
-      interpreter embedded by AWS CLI v2 at
-      /usr/local/aws-cli/v2/*/dist/libpython3.14.so.1.0. The latest available
-      AWS CLI v2 release (2.37.3) still bundles Python 3.14.6, so this
-      repository cannot remediate the finding without an upstream AWS CLI
-      release containing a fixed Python runtime. Review when AWS CLI updates
-      its embedded Python runtime.
-  - vulnerability: CVE-2026-11972
-    expires-at: "2026-10-25"
-    reason: *aws_cli_embedded_python_reason
-  - vulnerability: CVE-2026-15308
-    expires-at: "2026-10-25"
-    reason: *aws_cli_embedded_python_reason
-  - vulnerability: CVE-2026-13221
-    expires-at: "2026-10-03"
-    reason: &perl_base_image_reason >-
-      perl/perl-base/perl-modules-5.38/libperl5.38t64 are inherited from the
+  - vulnerability: CVE-2026-143951
+    expires-at: "2027-01-11"
+    reason: >-
+      dbus, dbus-bin, dbus-daemon, dbus-session-bus-common,
+      dbus-system-bus-common and libdbus-1-3 are inherited from the
       ubuntu:24.04 base image, not pinned in this Dockerfile. Fix
-      5.38.2-3.2ubuntu0.4 not yet baked into the base image digest.
-  - vulnerability: CVE-2026-12087
-    expires-at: "2026-10-03"
-    reason: *perl_base_image_reason
-  - vulnerability: CVE-2026-57433
-    expires-at: "2026-10-03"
-    reason: *perl_base_image_reason
-  - vulnerability: CVE-2026-9538
-    expires-at: "2026-10-03"
-    reason: *perl_base_image_reason
-  - vulnerability: CVE-2026-7017
-    expires-at: "2026-10-03"
-    reason: *perl_base_image_reason
-  - vulnerability: CVE-2026-48959
-    expires-at: "2026-10-03"
-    reason: *perl_base_image_reason
-  - vulnerability: CVE-2026-48962
-    expires-at: "2026-10-03"
-    reason: *perl_base_image_reason
-  - vulnerability: CVE-2026-57432
-    expires-at: "2026-10-03"
-    reason: *perl_base_image_reason
-  - vulnerability: CVE-2026-59850
-    expires-at: "2026-10-03"
-    reason: &libssh_base_image_reason >-
-      libssh-4 is inherited from the ubuntu:24.04 base image, not pinned in
-      this Dockerfile. Fix 0.10.6-2ubuntu0.5 not yet baked into the base
-      image digest.
-  - vulnerability: CVE-2026-59847
-    expires-at: "2026-10-03"
-    reason: *libssh_base_image_reason
-  - vulnerability: CVE-2026-54371
-    expires-at: "2026-10-03"
-    reason: >-
-      libattr1 is inherited from the ubuntu:24.04 base image, not pinned in
-      this Dockerfile. Fix 1:2.5.2-1ubuntu0.1 not yet baked into the base
-      image digest.
-  # Python bundled with AWS CLI v2 (3.14.6). Fixed upstream in Python 3.14.8,
-  # but no AWS CLI release bundles it yet. Remove once AWS CLI ships >= 3.14.8.
-  - vulnerability: CVE-2026-19445
-    package:
-      name: python
-      version: 3.14.6
-      location: "/usr/local/aws-cli/v2/*/dist/libpython3.14.so.1.0"
-  - vulnerability: CVE-2026-19553
-    package:
-      name: python
-      version: 3.14.6
-      location: "/usr/local/aws-cli/v2/*/dist/libpython3.14.so.1.0"
-  # AWS CLI bundles Python 3.14.8 (as of 2.39.2); fixed in 3.14.10
-  - vulnerability: CVE-2026-115557
-    package:
-      location: "/usr/local/aws-cli/**"
-  # AWS CLI 2.42.3 bundles Python 3.14.10; fixed in Python 3.14.11.
-  - vulnerability: CVE-2026-119170
-    package:
-      name: python
-      version: 3.14.10
-      location: "/usr/local/aws-cli/v2/*/dist/libpython3.14.so.1.0"
-  # AWS CLI 2.42.3 bundles Python 3.14.10; fixed in Python 3.14.11.
-  # Remove once an AWS CLI release bundles Python >= 3.14.11.
-  - vulnerability: CVE-2026-119170
-    expires-at: "2027-01-27"
-    reason: >-
-      Accepted temporary risk: this finding is limited to the Python 3.14.10
-      interpreter embedded by AWS CLI v2 at
-      /usr/local/aws-cli/v2/*/dist/libpython3.14.so.1.0. No AWS CLI v2
-      release yet bundles a fixed Python runtime, so this repository cannot
-      remediate the finding. Review when AWS CLI updates its embedded Python.
-    package:
-      name: python
-      version: 3.14.10
-      location: "/usr/local/aws-cli/v2/*/dist/libpython3.14.so.1.0"
+      1.14.10-4ubuntu4.2 not yet baked into the base image digest.
