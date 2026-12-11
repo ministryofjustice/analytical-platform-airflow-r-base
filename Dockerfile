@@ -63,18 +63,18 @@ apt-get install --yes \
   "libcurl4t64=8.5.0-2ubuntu10.16" \
   "git=1:2.43.0-1ubuntu7.5" \
   "git-man=1:2.43.0-1ubuntu7.5" \
-  "gpg=2.4.4-2ubuntu17.6" \
+  "gpg=2.4.4-2ubuntu17.7" \
   "jq=1.7.1-3ubuntu0.24.04.3" \
   "libjq1=1.7.1-3ubuntu0.24.04.3" \
   "libcap2=1:2.66-5ubuntu2.4" \
   "libaom3=3.8.2-2ubuntu0.2" \
   "libgnutls30t64=3.8.3-1.1ubuntu3.6" \
   "unzip=6.0-28ubuntu4.1" \
-  "libc-bin=2.39-0ubuntu8.12" \
-  "libc-dev-bin=2.39-0ubuntu8.12" \
-  "libc-devtools=2.39-0ubuntu8.12" \
-  "libc6=2.39-0ubuntu8.12" \
-  "libc6-dev=2.39-0ubuntu8.12" \
+  "libc-bin=2.39-0ubuntu8.13" \
+  "libc-dev-bin=2.39-0ubuntu8.13" \
+  "libc-devtools=2.39-0ubuntu8.13" \
+  "libc6=2.39-0ubuntu8.13" \
+  "libc6-dev=2.39-0ubuntu8.13" \
   "libauthen-sasl-perl=2.1700-1ubuntu0.1" \
   "libperl5.38t64=5.38.2-3.2ubuntu0.7" \
   "perl=5.38.2-3.2ubuntu0.7" \
@@ -84,9 +84,9 @@ apt-get install --yes \
   "libpcre2-8-0=10.42-4ubuntu2.2" \
   "openssl=3.0.13-0ubuntu3.18" \
   "openssh-client=1:9.6p1-3ubuntu13.20" \
-  "libheif1=1.17.6-1ubuntu4.10" \
-  "libheif-plugin-aomdec=1.17.6-1ubuntu4.10" \
-  "libheif-plugin-aomenc=1.17.6-1ubuntu4.10" \
+  "libheif1=1.17.6-1ubuntu4.11" \
+  "libheif-plugin-aomdec=1.17.6-1ubuntu4.11" \
+  "libheif-plugin-aomenc=1.17.6-1ubuntu4.11" \
   "zlib1g=1:1.3.dfsg-3.1ubuntu2.3" \
   "krb5-locales=1.20.1-6ubuntu2.12" \
   "libgssapi-krb5-2=1.20.1-6ubuntu2.12" \
@@ -94,7 +94,7 @@ apt-get install --yes \
   "libkrb5-3=1.20.1-6ubuntu2.12" \
   "libkrb5support0=1.20.1-6ubuntu2.12" \
   "libelf1t64=0.190-1.1ubuntu0.2" \
-  "libexpat1=2.6.1-2ubuntu0.8" \
+  "libexpat1=2.6.1-2ubuntu0.9" \
   "libsasl2-2=2.1.28+dfsg1-5ubuntu3.2" \
   "libsasl2-modules=2.1.28+dfsg1-5ubuntu3.2" \
   "libsasl2-modules-db=2.1.28+dfsg1-5ubuntu3.2" \
@@ -154,9 +154,9 @@ apt-get install --yes \
   "r-base=${R_VERSION}" \
   "r-base-core=${R_VERSION}" \
   "r-recommended=${R_VERSION}" \
-  "icu-devtools=74.2-1ubuntu3.2" \
-  "libicu-dev=74.2-1ubuntu3.2" \
-  "libicu74=74.2-1ubuntu3.2"
+  "icu-devtools=74.2-1ubuntu3.3" \
+  "libicu-dev=74.2-1ubuntu3.3" \
+  "libicu74=74.2-1ubuntu3.3"
 
 apt-get clean --yes
 
