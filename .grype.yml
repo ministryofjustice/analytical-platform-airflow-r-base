@@ -11,3 +11,10 @@ ignore:
       dbus-system-bus-common and libdbus-1-3 are inherited from the
       ubuntu:24.04 base image, not pinned in this Dockerfile. Fix
       1.14.10-4ubuntu4.2 not yet baked into the base image digest.
+  - vulnerability: CVE-2026-119170
+    expires-at: "2027-01-11"
+    reason: >-
+      Python 3.14.10 is bundled inside AWS CLI v2
+      (/usr/local/aws-cli/v2/2.42.3/dist/libpython3.14.so.1.0), not
+      installed from this Dockerfile. Fix 3.14.11 requires an upstream AWS
+      CLI release.
