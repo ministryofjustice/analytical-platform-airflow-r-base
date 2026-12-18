@@ -76,10 +76,10 @@ apt-get install --yes \
   "libc6=2.39-0ubuntu8.13" \
   "libc6-dev=2.39-0ubuntu8.13" \
   "libauthen-sasl-perl=2.1700-1ubuntu0.1" \
-  "libperl5.38t64=5.38.2-3.2ubuntu0.7" \
-  "perl=5.38.2-3.2ubuntu0.7" \
-  "perl-base=5.38.2-3.2ubuntu0.7" \
-  "perl-modules-5.38=5.38.2-3.2ubuntu0.7" \
+  "libperl5.38t64=5.38.2-3.2ubuntu0.8" \
+  "perl=5.38.2-3.2ubuntu0.8" \
+  "perl-base=5.38.2-3.2ubuntu0.8" \
+  "perl-modules-5.38=5.38.2-3.2ubuntu0.8" \
   "libssl3t64=3.0.13-0ubuntu3.18" \
   "libpcre2-8-0=10.42-4ubuntu2.2" \
   "openssl=3.0.13-0ubuntu3.18" \
@@ -104,7 +104,9 @@ apt-get install --yes \
   "libsmartcols1=2.39.3-9ubuntu6.7" \
   "libuuid1=2.39.3-9ubuntu6.7" \
   "mount=2.39.3-9ubuntu6.7" \
-  "util-linux=2.39.3-9ubuntu6.7"
+  "util-linux=2.39.3-9ubuntu6.7" \
+  "login=1:4.13+dfsg1-4ubuntu3.4" \
+  "passwd=1:4.13+dfsg1-4ubuntu3.4"
 
 apt-get clean --yes
 
