@@ -1,6 +1,6 @@
 #checkov:skip=CKV_DOCKER_2: HEALTHCHECK not required - Health checks are implemented downstream of this image
 
-FROM docker.io/library/ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391
+FROM docker.io/library/ubuntu:24.04@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09
 
 LABEL org.opencontainers.image.vendor="Ministry of Justice" \
       org.opencontainers.image.authors="Analytical Platform (analytical-platform@digital.justice.gov.uk)" \
@@ -22,8 +22,8 @@ ENV CONTAINER_USER="analyticalplatform" \
     CUDA_VERSION="13.5.0" \
     NVIDIA_DISABLE_REQUIRE="true" \
     NVIDIA_CUDA_COMPAT_VERSION="620.70.10-1ubuntu1" \
-    NVIDIA_CUDA_CUDART_VERSION="13.5.37-1" \
-    R_VERSION="4.6.2-2.2404.0" \
+    NVIDIA_CUDA_CUDART_VERSION="13.5.76-1" \
+    R_VERSION="4.6.2-3.2404.0" \
     NVIDIA_VISIBLE_DEVICES="all" \
     NVIDIA_DRIVER_CAPABILITIES="compute,utility" \
     LD_LIBRARY_PATH="/usr/local/nvidia/lib:/usr/local/nvidia/lib64" \
@@ -64,8 +64,8 @@ apt-get install --yes \
   "git=1:2.43.0-1ubuntu7.5" \
   "git-man=1:2.43.0-1ubuntu7.5" \
   "gpg=2.4.4-2ubuntu17.7" \
-  "jq=1.7.1-3ubuntu0.24.04.3" \
-  "libjq1=1.7.1-3ubuntu0.24.04.3" \
+  "jq=1.7.1-3ubuntu0.24.04.4" \
+  "libjq1=1.7.1-3ubuntu0.24.04.4" \
   "libcap2=1:2.66-5ubuntu2.4" \
   "libaom3=3.8.2-2ubuntu0.2" \
   "libgnutls30t64=3.8.3-1.1ubuntu3.6" \
@@ -88,11 +88,11 @@ apt-get install --yes \
   "libheif-plugin-aomdec=1.17.6-1ubuntu4.11" \
   "libheif-plugin-aomenc=1.17.6-1ubuntu4.11" \
   "zlib1g=1:1.3.dfsg-3.1ubuntu2.3" \
-  "krb5-locales=1.20.1-6ubuntu2.12" \
-  "libgssapi-krb5-2=1.20.1-6ubuntu2.12" \
-  "libk5crypto3=1.20.1-6ubuntu2.12" \
-  "libkrb5-3=1.20.1-6ubuntu2.12" \
-  "libkrb5support0=1.20.1-6ubuntu2.12" \
+  "krb5-locales=1.20.1-6ubuntu2.13" \
+  "libgssapi-krb5-2=1.20.1-6ubuntu2.13" \
+  "libk5crypto3=1.20.1-6ubuntu2.13" \
+  "libkrb5-3=1.20.1-6ubuntu2.13" \
+  "libkrb5support0=1.20.1-6ubuntu2.13" \
   "libelf1t64=0.190-1.1ubuntu0.2" \
   "libexpat1=2.6.1-2ubuntu0.9" \
   "libsasl2-2=2.1.28+dfsg1-5ubuntu3.2" \
